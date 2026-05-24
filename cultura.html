@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cultura y Bienestar | Andorra Experiencia</title>
+</head>
+<body>
+
+<header>
+    <div class="logo" role="banner">🏔️ Andorra</div>
+    <nav aria-label="Menú principal">
+        <button id="menu-mobile-btn" class="btn-toggle">☰</button>
+        <div class="nav-links" id="nav-menu">
+            <a href="index.html" data-key="nav_inicio">Inicio</a>
+            <a href="skiresorts.html" data-key="nav_estaciones">Estaciones</a>
+            <a href="cultura.html" data-key="nav_cultura">Cultura y Bienestar</a>
+        </div>
+        <button id="btn-idioma" class="btn-toggle">EN</button>
+        <button id="dark-mode-toggle" class="btn-toggle">🌙</button>
+    </nav>
+</header>
+
+<main id="main-content">
+    <section class="hero-sub" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/imagen6.jpg');">
+        <h1 data-key="cult_hero_h1">Cultura y Bienestar</h1>
+        <p data-key="cult_hero_p">Patrimonio, relajación y gastronomía en el corazón de los Pirineos</p>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title" data-key="heritage_title">Herencia Pirenaica</h2>
+        <div class="grid">
+            <article class="card-large" style="background-image: url('img/imagen5.jpg');">
+                <div class="card-content">
+                    <h3 data-key="romanesque_h3">Iglesias Románicas</h3>
+                    <p data-key="romanesque_p">Arquitectura de piedra del siglo XI perfectamente preservada.</p>
+                </div>
+            </article>
+            <article class="card-large" style="background-image: url('img/imagen7.jpg');">
+                <div class="card-content">
+                    <h3 data-key="villages_h3">Pueblos de Piedra</h3>
+                    <p data-key="villages_p">Pasea por calles empedradas y arquitectura ancestral en Ordino.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="bg-light">
+        <div class="container">
+            <h2 class="section-title" data-key="wellness_main_title">Bienestar Termal</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="card-img" style="background-image: url('img/imagen8.jpg');"></div>
+                    <div class="p-8">
+                        <h3>Caldea</h3>
+                        <p data-key="caldea_p">El centro termolúdico más emblemático de Europa con aguas naturales.</p>
+                        <ul class="features-list">
+                            <li data-key="feat_lagoon">Lagunas Termales</li>
+                            <li data-key="feat_views">Vistas Panorámicas</li>
+                            <li data-key="feat_relax">Relax Total</li>
+                        </ul>
+                        <a href="#" class="btn-full" data-key="book_visit">Reserva tu Visita</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-img" style="background-image: url('img/imagen9.jpg');"></div>
+                    <div class="p-8">
+                        <h3>Sport Wellness Spa</h3>
+                        <p data-key="spa_p">Tratamientos exclusivos y masajes con piedras volcánicas.</p>
+                        <ul class="features-list">
+                            <li data-key="feat_stones">Masaje con Piedras</li>
+                            <li data-key="feat_sauna">Sauna y Vapor</li>
+                            <li data-key="feat_pools">Piscinas</li>
+                        </ul>
+                        <a href="#" class="btn-full" data-key="book_visit">Reserva tu Visita</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="grid-gastronomia">
+            <div class="img-box" style="background-image: url('img/imagen10.jpg');"></div>
+            <div class="text-box">
+                <h2 class="section-title" style="text-align: left; margin-bottom: 1rem;" data-key="gastro_h2">Gastronomía de Borda</h2>
+                <p style="font-size: 1.1rem; color: #475569;" data-key="gastro_p">Saborea la Escudella y el Trinxat tradicional junto a la chimenea. Una experiencia culinaria de alta montaña única en el mundo.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<section class="cta-blue">
+    <h2 data-key="cta_final_h2">¿Listo para tu escapada?</h2>
+    <p style="margin-bottom: 2rem;" data-key="cta_final_p">Vive la magia de Andorra este invierno.</p>
+    <a href="#" class="btn-orange" data-key="cta_final_btn">Reserva tu Experiencia</a>
+</section>
+
+
+<script src="script.js" defer></script>
+</body>
+</html>

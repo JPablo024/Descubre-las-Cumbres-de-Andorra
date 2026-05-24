@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Explora Andorra: el destino definitivo para el esquí de clase mundial, la cultura pirenaica y el bienestar en el corazón de los Pirineos.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Andorra Experiencia | Inicio</title>
+</head>
+<body>
+<header>
+    <div class="logo" role="banner">🏔️ Andorra</div>
+    <nav aria-label="Menú principal">
+        <button id="menu-mobile-btn" class="btn-toggle" aria-label="Abrir menú">☰</button>
+
+        <div class="nav-links" id="nav-menu">
+            <a href="index.html" data-key="nav_inicio">Inicio</a>
+            <a href="skiresorts.html" data-key="nav_estaciones">Estaciones</a>
+            <a href="cultura.html" data-key="nav_cultura">Cultura y Bienestar</a>
+        </div>
+        <button id="btn-idioma" class="btn-toggle">EN</button>
+        <button id="dark-mode-toggle" class="btn-toggle" aria-label="Cambiar modo">🌙</button>
+    </nav>
+</header>
+
+<main id="main-content">
+    <section class="hero" role="img" aria-label="Montañas nevadas de Andorra">
+        <h1 id="hero-title" data-key="hero_h1">Descubre las Cumbres de Andorra</h1>
+        <p data-key="hero_p">Vive el esquí de clase mundial, la auténtica cultura pirenaica y el bienestar de montaña en el corazón de los Pirineos.</p>
+        <a href="skiresorts.html" class="btn-orange" data-key="hero_btn">Planifica tu Viaje →</a>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title" data-key="why_title">Por qué elegir Andorra</h2>
+        <p style="text-align: center; margin-bottom: 3rem; color: #71717a;" data-key="why_subtitle">Una mezcla perfecta de aventura, cultura y relajación en las montañas pirenaicas.</p>
+        
+        <div class="grid">
+            <article class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;" aria-hidden="true">❄️</div>
+                <h3 data-key="card1_h3">Esquí de Clase Mundial</h3>
+                <p style="margin-top: 1rem;" data-key="card1_p">Más de 300 km de pistas impecables en Grandvalira y Vallnord, aptas para todos los niveles.</p>
+            </article>
+
+            <article class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;" aria-hidden="true">🏔️</div>
+                <h3 data-key="card2_h3">Patrimonio Pirenaico</h3>
+                <p style="margin-top: 1rem;" data-key="card2_p">Descubre iglesias románicas centenarias, pueblos de piedra y auténticas tradiciones.</p>
+            </article>
+
+            <article class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;" aria-hidden="true">✨</div>
+                <h3 data-key="card3_h3">Bienestar y Lujo</h3>
+                <p style="margin-top: 1rem;" data-key="card3_p">Relájate en balnearios de renombre mundial y disfruta de la gastronomía de montaña.</p>
+            </article>
+        </div>
+    </section>
+    <section class="slider-section">
+    <h2 class="section-title" style="text-align: center;">Galería de Andorra</h2>
+    <div class="slider-container">
+        <div class="slide active"><img src="img/slider1.jpg" alt="Andorra Nieve"></div>
+        <div class="slide"><img src="img/slider2.jpg" alt="Andorra Cultura"></div>
+        <div class="slide"><img src="img/slider3.jpg" alt="Andorra Termas"></div>
+        <div class="slide"><img src="img/slider4.jpg" alt="Andorra Montaña"></div>
+
+        <button class="slider-btn prev" id="prevBtn">❮</button>
+        <button class="slider-btn next" id="nextBtn">❯</button>
+    </div>
+</section>
+
+    <section class="cta-blue">
+        <h2 data-key="cta_h2">¿Listo para tu aventura en la montaña?</h2>
+        <p data-key="cta_p">Comienza a planificar tu escapada perfecta a Andorra hoy mismo.</p>
+        <div class="cta-buttons">
+            <a href="skiresorts.html" class="btn-orange" data-key="cta_btn1">Explorar Estaciones</a>
+            <a href="cultura.html" class="btn-white" data-key="cta_btn2">Cultura y Bienestar</a>
+        </div>
+    </section>
+</main>
+
+
+    
+    <script src="script.js" defer></script>
+</body>
+</html>

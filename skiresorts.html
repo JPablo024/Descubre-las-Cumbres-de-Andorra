@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Estaciones de Esquí | Andorra Experiencia</title>
+</head>
+<body>
+
+<header>
+    <div class="logo" role="banner">🏔️ Andorra</div>
+    <nav aria-label="Menú principal">
+        <button id="menu-mobile-btn" class="btn-toggle">☰</button>
+
+        <div class="nav-links" id="nav-menu">
+            <a href="index.html" data-key="nav_inicio">Inicio</a>
+            <a href="skiresorts.html" data-key="nav_estaciones">Estaciones</a>
+            <a href="cultura.html" data-key="nav_cultura">Cultura y Bienestar</a>
+        </div>
+        <button id="btn-idioma" class="btn-toggle">EN</button>
+        <button id="dark-mode-toggle" class="btn-toggle">🌙</button>
+    </nav>
+</header>
+
+<main id="main-content">
+    <section class="hero-sub" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/imagen2.jpg');">
+        <h1 data-key="resorts_hero_h1">Estaciones de Esquí</h1>
+        <p data-key="resorts_hero_p">Explora los mejores destinos de nieve en los Pirineos</p>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title" data-key="resorts_main_title">Nuestras Estaciones Principales</h2>
+        <div class="grid">
+            
+            <article class="card">
+                <div class="card-img" style="background-image: url('img/imagen2.jpg');"></div>
+                <div style="padding: 1.5rem;">
+                    <h3>Grandvalira</h3>
+                    <p style="color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;">📍 Encamp, Canillo, Soldeu</p>
+                    <p data-key="gv_desc">La estación de esquí más grande de los Pirineos con terreno para todos los niveles.</p>
+                    
+                    <div style="display: flex; gap: 2rem; margin: 1.5rem 0; border-top: 1px solid #eee; padding-top: 1rem;">
+                        <div><strong style="font-size: 1.2rem; color: var(--dark);">210km</strong><br><span style="font-size: 0.8rem; color: #64748b;" data-key="slope_text">de pistas</span></div>
+                        <div><strong style="font-size: 1.2rem; color: var(--dark);">2.640m</strong><br><span style="font-size: 0.8rem; color: #64748b;" data-key="alt_text">altitud máx.</span></div>
+                    </div>
+                    <a href="#" class="btn-full" data-key="view_details">Ver Detalles</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('img/imagen4.jpg');"></div>
+                <div style="padding: 1.5rem;">
+                    <h3>Vallnord Pal Arinsal</h3>
+                    <p style="color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;">📍 La Massana</p>
+                    <p data-key="vn_desc">Perfecta para familias con terreno variado y excelentes snowparks en un entorno único.</p>
+                    
+                    <div style="display: flex; gap: 2rem; margin: 1.5rem 0; border-top: 1px solid #eee; padding-top: 1rem;">
+                        <div><strong style="font-size: 1.2rem; color: var(--dark);">63km</strong><br><span style="font-size: 0.8rem; color: #64748b;" data-key="slope_text">de pistas</span></div>
+                        <div><strong style="font-size: 1.2rem; color: var(--dark);">2.560m</strong><br><span style="font-size: 0.8rem; color: #64748b;" data-key="alt_text">altitud máx.</span></div>
+                    </div>
+                    <a href="#" class="btn-full" data-key="view_details">Ver Detalles</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section style="background-color: var(--light); padding-bottom: 80px;">
+        <div class="container">
+            <h2 class="section-title" data-key="act_title">Actividades de Montaña</h2>
+            <div class="grid-activities">
+                <a href="#" class="act-card" style="background-image: url('img/imagen3.jpg');"><h3 data-key="act1">Esquí Alpino</h3></a>
+                <a href="#" class="act-card" style="background-image: url('img/imagen4.jpg');"><h3 data-key="act2">Snowboard</h3></a>
+                <a href="#" class="act-card" style="background-image: url('img/imagen2.jpg');"><h3 data-key="act3">Escuela de Esquí</h3></a>
+                <a href="#" class="act-card" style="background-image: url('img/imagen3.jpg');"><h3 data-key="act4">Fuera de Pista</h3></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-blue">
+        <h2 data-key="cta_ski_h2">¿Listo para deslizarte por la nieve?</h2>
+        <p style="margin-bottom: 2rem; opacity: 0.9;" data-key="cta_ski_p">Reserva tu forfait y equipo de esquí hoy mismo</p>
+        <a href="#" class="btn-orange" data-key="cta_ski_btn">Reserva tu Experiencia</a>
+    </section>
+</main>
+
+    
+    <script src="script.js" defer></script>
+</body>
+</html>
